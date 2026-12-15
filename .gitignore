@@ -1,0 +1,8 @@
+数据/
+Runtime/
+证书/*.key
+证书/*.crt
+证书/指纹校验.txt
+__pycache__/
+*.pyc
+*.log
